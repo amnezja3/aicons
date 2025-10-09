@@ -4,7 +4,7 @@ Priority: optional
 Maintainer: YOUR_NAME <dev@yourdomain>
 Build-Depends: debhelper-compat (= 13), dh-python, python3-all, pybuild-plugin-pyproject
 Standards-Version: 4.6.2
-Homepage: https://github.com/ORG/aicons
+Homepage: https://github.com/amnezja3/aicons
 
 Package: aicons
 Architecture: all
