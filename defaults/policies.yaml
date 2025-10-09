@@ -1,0 +1,19 @@
+mode:
+  view_only: false
+risk:
+  max_allowed: medium
+  confirm_required_for: [medium, high]
+exec:
+  allow_shell_as_root: false
+  path_whitelist: ["/usr/bin", "/usr/sbin", "/bin", "/sbin"]
+  env_allow: ["LANG=C", "LC_ALL=C"]
+fs_edit:
+  allow_paths: ["/etc", "/usr/local/etc"]
+  deny_paths: ["/etc/shadow", "/etc/passwd"]
+  backup_suffix: ".bak"
+llm:
+  enabled: true
+  remote: false
+  redaction_level: strict
+adapters:
+  enabled: ["pkg.apt", "svc.systemd", "fs.edit", "sh"]

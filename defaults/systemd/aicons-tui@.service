@@ -1,0 +1,10 @@
+[Unit]
+Description=AI Console TUI for %%i
+
+[Service]
+Type=simple
+User=%i
+ExecStart=/usr/bin/aicons tui
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,6 @@
+defaults/systemd/*.service   usr/lib/systemd/system/
+defaults/sudoers/aicons      etc/sudoers.d/
+defaults/logrotate/aicons    etc/logrotate.d/
+defaults/policies.yaml       etc/aicons/policies.yaml
+defaults/rules.yaml          etc/aicons/rules.yaml
+defaults/prompts/plan_v1.txt etc/aicons/prompts/plan_v1.txt

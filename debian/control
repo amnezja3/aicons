@@ -1,0 +1,13 @@
+Source: aicons
+Section: admin
+Priority: optional
+Maintainer: YOUR_NAME <dev@yourdomain>
+Build-Depends: debhelper-compat (= 13), dh-python, python3-all, pybuild-plugin-pyproject
+Standards-Version: 4.6.2
+Homepage: https://github.com/ORG/aicons
+
+Package: aicons
+Architecture: all
+Depends: ${misc:Depends}, ${python3:Depends}, systemd, sudo, python3-requests, python3-yaml, python3-typer, python3-rich, python3-psutil, python3-jinja2
+Description: AI Console — czatowa konsola systemowa z lokalnym LLM
+ Kontekstowa diagnoza, plany kroków, tryb eksperta, obserwacja journald/D-Bus.

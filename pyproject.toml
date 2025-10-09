@@ -1,0 +1,29 @@
+[project]
+name = "aicons"
+version = "0.1.0"
+description = "AI-konsola: czatowa konsola systemowa z lokalnym LLM"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"   # <— było {text="Apache-2.0"} (ostrzeżenie znika)
+dependencies = [
+  "typer>=0.12",
+  "rich>=13.7",
+  "pyyaml>=6.0",
+  "requests>=2.32",
+  "psutil>=5.9",
+  "jinja2>=3.1"
+]
+
+[project.scripts]
+aicons = "ai_console.__main__:app"
+
+[build-system]
+requires = ["setuptools>=68", "wheel", "build"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["ai_console*"]
+exclude = ["tests*", "debian*", "defaults*", "scripts*", ".*"]

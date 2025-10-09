@@ -1,0 +1,16 @@
+[Unit]
+Description=AI Console Observer
+After=network.target
+Requires=aicons-bus.service
+
+[Service]
+Type=simple
+User=root
+ExecStart=/usr/bin/aicons observer
+Restart=always
+NoNewPrivileges=yes
+ProtectSystem=full
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

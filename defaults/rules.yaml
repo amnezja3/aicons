@@ -1,0 +1,10 @@
+# Przykładowe reguły startowe (stub)
+- id: R_DISK_FULL_90
+  match: { name: "disk.full", where: "facts.pct >= 90" }
+  actions:
+    summary: "Mało miejsca na {{facts.mount}} ({{facts.pct}}%)."
+    plan:
+      - { title: "Największe katalogi", tool: "sh",
+          args: { cmd: "sudo du -xhd1 {{facts.mount}} | sort -hr | head -n 20" }, risk: "low" }
+      - { title: "Wyczyść apt cache", tool: "sh", args: { cmd: "sudo apt-get clean" }, risk: "low" }
+  priority: 90

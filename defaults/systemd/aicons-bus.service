@@ -1,0 +1,12 @@
+[Unit]
+Description=AI Console Event Bus
+After=network.target
+
+[Service]
+Type=simple
+User=root
+ExecStart=/usr/bin/aicons busd
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

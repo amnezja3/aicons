@@ -1,0 +1,10 @@
+#!/bin/sh
+set -e
+[ -f /etc/sudoers.d/aicons ] && chmod 0440 /etc/sudoers.d/aicons
+getent group aicons >/dev/null 2>&1 || groupadd --system aicons || true
+touch /var/log/ai-console.log || true
+chmod 0644 /var/log/ai-console.log || true
+systemctl daemon-reload || true
+systemctl enable --now aicons-bus.service || true
+systemctl enable --now aicons-observer.service || true
+exit 0
