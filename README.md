@@ -7,7 +7,6 @@ Lokalny LLM on‑prem, least‑privilege, pełny audyt oraz **Tryb Eksperta**, k
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](#license)
 [![Open Source](https://img.shields.io/badge/status-Open%20Source-brightgreen)](#ogłoszenie-open-source)
 
-> Podmień `amnezja3/aicons` na właściwą nazwę repozytorium.
 
 ---
 
