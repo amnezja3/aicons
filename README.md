@@ -3,11 +3,11 @@
 Czyta logi, rozumie kontekst i proponuje bezpieczne kroki: **preview → confirm → run → rollback**.  
 Lokalny LLM on‑prem, least‑privilege, pełny audyt oraz **Tryb Eksperta**, który uczy się Twoich komend.
 
-[![Build](https://img.shields.io/github/actions/workflow/status/ORG/aicons/ci.yml?branch=main)](https://github.com/ORG/aicons/actions)
+[![Build](https://img.shields.io/github/actions/workflow/status/amnezja3/aicons/ci.yml?branch=main)](https://github.com/amnezja3/aicons/actions)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](#license)
 [![Open Source](https://img.shields.io/badge/status-Open%20Source-brightgreen)](#ogłoszenie-open-source)
 
-> Podmień `ORG/aicons` na właściwą nazwę repozytorium.
+> Podmień `amnezja3/aicons` na właściwą nazwę repozytorium.
 
 ---
 
@@ -69,7 +69,7 @@ W Readme znajdziecie informacje o zasadach wkładu (DCO/CoC), security i roadmap
 ```bash
 sudo apt-get update && sudo apt-get install -y python3-pip pipx
 pipx ensurepath
-pipx install "git+https://github.com/ORG/aicons.git#egg=aicons"   # TODO: podmień ORG/aicons
+pipx install "git+https://github.com/amnezja3/aicons.git#egg=aicons"   # TODO: podmień amnezja3/aicons
 aicons --help
 ```
 
