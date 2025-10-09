@@ -276,9 +276,6 @@ include = ["ai_console*"]
 exclude = ["defaults*", "debian*", "tests*", "scripts*", ".*"]
 ```
 
-**Mam dwa katalogi `planner/tools` i importy się gryzą**  
-Usuń toplevel `planner/` (zostaje tylko `ai_console/planner/tools`).
-
 **`python -m ai_console` mówi „Missing command”**  
 To normalne — podaj subkomendę: `tui | observer | busd | rules_lint | health | demo`.
 
