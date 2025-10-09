@@ -1,0 +1,19 @@
+name: "✨ Feature request"
+description: Zaproponuj funkcję
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem do rozwiązania
+      placeholder: "Kiedy ..., chciałbym ..., aby ..."
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Propozycja rozwiązania
+      placeholder: "Dodajmy ...; UX: ...; Bezpieczeństwo: ..."
+  - type: textarea
+    id: alt
+    attributes:
+      label: Alternatywy
+      placeholder: "Rozważałem ..."

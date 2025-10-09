@@ -1,0 +1,27 @@
+name: "🐛 Bug report"
+description: Zgłoś błąd
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: Co się stało?
+      description: Opisz błąd i oczekiwane zachowanie.
+      placeholder: ...
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Kroki reprodukcji
+      placeholder: "1. ...\n2. ..."
+  - type: input
+    id: version
+    attributes:
+      label: Wersja aicons
+      placeholder: "v0.1.0"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logi/trace
+      render: shell
