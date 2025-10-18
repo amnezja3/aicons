@@ -68,7 +68,7 @@ W Readme znajdziecie informacje o zasadach wkładu (DCO/CoC), security i roadmap
 ```bash
 sudo apt-get update && sudo apt-get install -y python3-pip pipx
 pipx ensurepath
-pipx install "git+https://github.com/amnezja3/aicons.git#egg=aicons"   # TODO: podmień amnezja3/aicons
+pipx install "git+https://github.com/amnezja3/aicons.git#egg=aicons"   
 aicons --help
 ```
 
