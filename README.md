@@ -107,7 +107,7 @@ aicons demo disk.full 92 /
 
 ---
 
-## Jak to działa (wysoki poziom)
+## Jak to działa (wysoki poziom) 
 ```
 ┌────────────┐     zdarzenia      ┌──────────────┐   reguły+LLM   ┌───────────┐    kroki     ┌─────────────┐
 │  Watcher   │ ───────────────▶   │  Event Bus   │ ─────────────▶ │  Rules/   │ ───────────▶ │  Planner /  │
