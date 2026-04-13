@@ -18,7 +18,7 @@ dependencies = [
 aicons = "ai_console.__main__:app"
 
 [build-system]
-requires = ["setuptools>=68", "wheel", "build"]
+requires = ["setuptools>=82.0.1", "wheel", "build"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
